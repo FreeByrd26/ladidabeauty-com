@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>For Laura: what Cam needs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#111;--muted:#6b6b6b;--line:#e6e2de;--soft:#f6f4f2}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Open Sans',system-ui,sans-serif}
+  main{max-width:640px;margin:0 auto;padding:44px 20px 70px}
+  .brand{font-family:'Josefin Sans',sans-serif;letter-spacing:.28em;font-size:13px;color:var(--muted);text-transform:uppercase;margin:0 0 16px}
+  h1{font-family:'Josefin Sans',sans-serif;font-weight:300;font-size:32px;line-height:1.15;letter-spacing:.03em;margin:0 0 8px;text-transform:uppercase}
+  .lede{color:var(--muted);margin:0 0 30px}
+  h2{font-family:'Josefin Sans',sans-serif;font-weight:400;font-size:13px;letter-spacing:.22em;text-transform:uppercase;margin:34px 0 4px;color:var(--muted)}
+  .item{border-top:1px solid var(--line);padding:18px 0}
+  .what{font-weight:600;margin:0}
+  .why{color:var(--muted);margin:2px 0 10px;font-size:15px}
+  a{color:var(--ink)}
+  label.opt{display:flex;gap:10px;align-items:center;margin:6px 0;cursor:pointer}
+  label.opt input{width:20px;height:20px;accent-color:#111;flex:none}
+  .lbl{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}
+  input[type=text],input[type=url],textarea{width:100%;border:1px solid #ccc;background:#fff;padding:11px 12px;font:16px 'Open Sans',sans-serif}
+  textarea{min-height:84px;resize:vertical}
+  code{background:var(--soft);padding:3px 7px;font-size:13px;word-break:break-all}
+  .copy{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+  button.c{font:11px 'Open Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);background:#fff;padding:4px 9px;cursor:pointer}
+  table{border-collapse:collapse;width:100%;font-size:13px;margin:6px 0 10px}
+  td{padding:6px 6px 6px 0;border-top:1px solid var(--line);vertical-align:top}
+  td:first-child{white-space:nowrap;color:var(--muted)}
+  .send{position:sticky;bottom:0;background:#fff;padding:16px 0 8px;border-top:1px solid var(--line);margin-top:24px}
+  .send button{width:100%;background:#111;color:#fff;border:0;padding:16px;font:14px 'Open Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
+  .send p{color:var(--muted);font-size:13px;text-align:center;margin:8px 0 0}
+  .sent{padding:40px 0;text-align:center}
+  .sent h2{color:var(--ink);font-size:18px}
+  .sent button{margin-top:14px;background:#fff;border:1px solid #111;padding:10px 18px;font:13px 'Open Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">La Di Da Beauty</p>
+  <h1>What Cam needs from you</h1>
+  <p class="lede">All four sites are live. Fill in what you can and tap Send. Skip anything, and come back anytime to send more. It goes straight to Cam.</p>
+
+  <form name="Laura's answers for Cam" id="laura-form">
+
+  <h2>Send or do</h2>
+
+  <div class="item">
+    <p class="what">1. Add Cam to your Stripe</p>
+    <p class="why">Turns on card checkout for your gifts, Bridal Beauty Coach guides, the 30 Day Challenge and the Wedding Countdown game. Money goes straight to you. Until then, each one has an order form that comes to your email.</p>
+    <p class="why"><a href="https://dashboard.stripe.com/settings/team" target="_blank" rel="noopener">Open Stripe team settings</a> → + Add member → role Developer</p>
+    <div class="copy"><code>cameron@freebyrd.pro</code><button type="button" class="c" data-copy="cameron@freebyrd.pro">Copy</button></div>
+    <label class="opt"><input type="checkbox" data-name="1. Stripe: Cam invited" value="Done"> Done</label>
+  </div>
+
+  <div class="item">
+    <p class="what">2. Bride Trial Checklist PDF</p>
+    <p class="why">The old file was on Kajabi and is gone. The free download is waiting on it.</p>
+    <span class="lbl">Link to the PDF (Google Drive, Dropbox…)</span>
+    <input type="text" data-name="2. Checklist PDF link" placeholder="Paste a link">
+    <p class="why" style="margin-top:8px">Or email the file to cameron@freebyrd.pro.</p>
+  </div>
+
+  <div class="item">
+    <p class="what">3. New Diana's HoneyBook link</p>
+    <p class="why">Her "Request" button goes to the general form until then.</p>
+    <input type="text" data-name="3. Diana HoneyBook link" placeholder="portal.ladidabeauty.com/public/…">
+    <label class="opt"><input type="checkbox" data-name="3. Diana has no form" value="She doesn't have one, keep the general form"> She doesn't have one</label>
+  </div>
+
+  <div class="item">
+    <p class="what">4. Bios: Migle, Gracie, Bonnie, new Diana</p>
+    <p class="why">They don't have full pages yet, so theirs are short. Bonnie's and Diana's headshots are in.</p>
+    <span class="lbl">Migle bio</span><textarea data-name="4. Migle bio"></textarea>
+    <span class="lbl">Gracie bio</span><textarea data-name="4. Gracie bio"></textarea>
+    <span class="lbl">Bonnie bio</span><textarea data-name="4. Bonnie bio"></textarea>
+    <span class="lbl">New Diana bio</span><textarea data-name="4. New Diana bio"></textarea>
+    <span class="lbl">Link to Migle's and Gracie's photos (Google Drive, Dropbox…)</span><input type="text" data-name="4. Photos link" placeholder="Paste a link">
+  </div>
+
+  <div class="item">
+    <p class="what">5. Bring weddingcountdowngame.com back online</p>
+    <p class="why">The site is rebuilt and ready. The domain still points to the old platform, so it's offline until these are in. GoDaddy → weddingcountdowngame.com → DNS.</p>
+    <table>
+      <tr><td>Delete</td><td>A&nbsp;&nbsp;@&nbsp;&nbsp;34.202.63.170</td></tr>
+      <tr><td>Add A @</td><td><div class="copy" style="margin:0"><code>185.199.108.153</code><button type="button" class="c" data-copy="185.199.108.153">Copy</button></div></td></tr>
+      <tr><td>Add A @</td><td><div class="copy" style="margin:0"><code>185.199.109.153</code><button type="button" class="c" data-copy="185.199.109.153">Copy</button></div></td></tr>
+      <tr><td>Add A @</td><td><div class="copy" style="margin:0"><code>185.199.110.153</code><button type="button" class="c" data-copy="185.199.110.153">Copy</button></div></td></tr>
+      <tr><td>Add A @</td><td><div class="copy" style="margin:0"><code>185.199.111.153</code><button type="button" class="c" data-copy="185.199.111.153">Copy</button></div></td></tr>
+      <tr><td>CNAME www</td><td><div class="copy" style="margin:0"><code>freebyrd26.github.io</code><button type="button" class="c" data-copy="freebyrd26.github.io">Copy</button></div></td></tr>
+    </table>
+    <label class="opt"><input type="checkbox" data-name="5. Wedding Countdown DNS" value="Done"> Done</label>
+  </div>
+
+  <div class="item">
+    <p class="what">6. 3 more records in GoDaddy</p>
+    <p class="why">Locks your domains to your sites so no one else can use them.</p>
+    <p class="why">Each one: Type TXT, Name <code>_github-pages-challenge-FreeByrd26</code> (GoDaddy adds the domain itself).</p>
+    <table>
+      <tr><td>ladidabeauty.com</td><td><div class="copy" style="margin:0"><code>0341cb9f8d64380c0a4b4b89ecdb54</code><button type="button" class="c" data-copy="0341cb9f8d64380c0a4b4b89ecdb54">Copy</button></div></td></tr>
+      <tr><td>thelauragarcia.com</td><td><div class="copy" style="margin:0"><code>9880cdb0aaad2d2edb20e1e61dac34</code><button type="button" class="c" data-copy="9880cdb0aaad2d2edb20e1e61dac34">Copy</button></div></td></tr>
+      <tr><td>bridalbeautycoach.com</td><td><div class="copy" style="margin:0"><code>e0ab712b73dcff136e15c68804b529</code><button type="button" class="c" data-copy="e0ab712b73dcff136e15c68804b529">Copy</button></div></td></tr>
+    </table>
+    <label class="opt"><input type="checkbox" data-name="6. GoDaddy TXT records" value="Done"> Done</label>
+  </div>
+
+  <h2>Decide</h2>
+
+  <div class="item">
+    <p class="what">7. 30 Day Beauty Challenge ($33)</p>
+    <p class="why">Cam found it and put it back on thelauragarcia.com. Still selling it?</p>
+    <label class="opt"><input type="radio" name="challenge" data-name="7. 30 Day Challenge" value="Yes, keep selling it"> Yes, keep selling it</label>
+    <label class="opt"><input type="radio" name="challenge" data-name="7. 30 Day Challenge" value="No, take it down"> No, take it down</label>
+  </div>
+
+  <div class="item">
+    <p class="what">8. thelauragarcia.com: 2 buttons that go nowhere</p>
+    <p class="why">"Access your FREE CHALLENGE" and "WORK 1-1 WITH ME" weren't linked on the old site either. Where should they go? A link, or "remove".</p>
+    <span class="lbl">Access your FREE CHALLENGE</span><input type="text" data-name="8. TLG: Free challenge button">
+    <span class="lbl">WORK 1-1 WITH ME</span><input type="text" data-name="8. TLG: Work 1-1 button">
+  </div>
+
+  <div class="item">
+    <p class="what">9. Whole Woman Mastermind</p>
+    <p class="why">mastermind.thelauragarcia.com still shows the 2023 Black Friday sale. Its buttons now go to the application form.</p>
+    <label class="opt"><input type="radio" name="mastermind" data-name="9. Mastermind" value="Keep it as is"> Keep it as is</label>
+    <label class="opt"><input type="radio" name="mastermind" data-name="9. Mastermind" value="Update it (I'll send new details)"> Update it (I'll send new details)</label>
+    <label class="opt"><input type="radio" name="mastermind" data-name="9. Mastermind" value="Take it down"> Take it down</label>
+  </div>
+
+  <div class="item">
+    <p class="what">10. Rise &amp; Thrive ($777)</p>
+    <p class="why">Its old Kajabi link is dead.</p>
+    <label class="opt"><input type="radio" name="rise" data-name="10. Rise & Thrive" value="Still selling it: add a page and checkout"> Still selling it: add a page and checkout</label>
+    <label class="opt"><input type="radio" name="rise" data-name="10. Rise & Thrive" value="Not selling it"> Not selling it</label>
+  </div>
+
+  <div class="item">
+    <p class="what">Anything else for Cam?</p>
+    <textarea data-name="Notes"></textarea>
+  </div>
+
+  <div class="send">
+    <button type="submit">Send to Cam</button>
+    <p>Send now, send again later. Nothing gets overwritten.</p>
+  </div>
+  </form>
+</main>
+<script src="/js/site-config.js"></script>
+<script src="/js/fb-forms.js"></script>
+<script>
+document.querySelectorAll('button[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.getAttribute('data-copy');
+    try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)})}catch(e){}
+  });
+});
+// leave blank answers out of Cam's email: an input with no name is skipped by fb-forms.js (runs before its submit handler)
+document.querySelector('.send button').addEventListener('click',function(){
+  document.querySelectorAll('#laura-form input[type=text], #laura-form textarea').forEach(function(el){
+    if(!el.value.trim()){['data-name','placeholder','name','id'].forEach(function(a){el.removeAttribute(a)});}
+  });
+});
+// after fb-forms.js sends, it swaps the form for a generic thank-you; show Cam-specific wording instead
+(function(){
+  var f=document.getElementById('laura-form');
+  new MutationObserver(function(){
+    if(f.querySelector('.fb-form-thanks')){
+      f.innerHTML='<div class="sent"><h2>Sent to Cam</h2><p>Thank you! Come back anytime to send more.</p><button type="button" onclick="location.reload()">Send more</button></div>';
+      window.scrollTo(0,0);
+    }
+  }).observe(f,{childList:true});
+})();
+</script>
+</body>
+</html>
